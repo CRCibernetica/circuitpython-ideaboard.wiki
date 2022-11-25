@@ -7,3 +7,7 @@ Welcome to the CRCibernetica IdeaBoard wiki!
 [3. Installation](https://github.com/CRCibernetica/circuitpython-ideaboard/wiki/3.-Installation)
 
 [4. IdeaBoard Library Usage](https://github.com/CRCibernetica/circuitpython-ideaboard/wiki/4.-IdeaBoard-Library-Usage)
+
+[5. CircuitPython Getting Started](https://github.com/CRCibernetica/circuitpython-ideaboard/wiki/5.-CircuitPython-Getting-Started)
+
+[6. Adafruit IO](https://github.com/CRCibernetica/circuitpython-ideaboard/wiki/6.-Adafruit-IO)
