@@ -11,3 +11,5 @@ Welcome to the CRCibernetica IdeaBoard wiki!
 [5. CircuitPython Getting Started](https://github.com/CRCibernetica/circuitpython-ideaboard/wiki/5.-CircuitPython-Getting-Started)
 
 [6. Adafruit IO](https://github.com/CRCibernetica/circuitpython-ideaboard/wiki/6.-Adafruit-IO)
+
+[7. Playing Music](https://github.com/CRCibernetica/circuitpython-ideaboard/wiki/7.-Playing-Music)
