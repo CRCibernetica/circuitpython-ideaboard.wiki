@@ -13,3 +13,5 @@ Welcome to the CRCibernetica IdeaBoard wiki!
 [6. Adafruit IO](https://github.com/CRCibernetica/circuitpython-ideaboard/wiki/6.-Adafruit-IO)
 
 [7. Playing Music](https://github.com/CRCibernetica/circuitpython-ideaboard/wiki/7.-Playing-Music)
+
+[8. ESPNOW Communication](https://github.com/CRCibernetica/circuitpython-ideaboard/wiki/8.-ESPNOW)
