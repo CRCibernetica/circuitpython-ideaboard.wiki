@@ -4,14 +4,16 @@ Welcome to the CRCibernetica IdeaBoard wiki!
 
 [2. Pinouts and Jumper Settings](https://github.com/CRCibernetica/circuitpython-ideaboard/wiki/2.-Pinouts-and-Jumper-Settings)
 
-[3. Installation](https://github.com/CRCibernetica/circuitpython-ideaboard/wiki/3.-Installation)
+[3. IdeaScratch Getting Started](https://github.com/CRCibernetica/circuitpython-ideaboard/wiki/3.-IdeaScratch-Getting-Started)
 
-[4. IdeaBoard Library Usage](https://github.com/CRCibernetica/circuitpython-ideaboard/wiki/4.-IdeaBoard-Library-Usage)
+[4. IdeaCode Getting Started](https://github.com/CRCibernetica/circuitpython-ideaboard/wiki/4.-IdeaCode-Getting-Started)
 
-[5. CircuitPython Getting Started](https://github.com/CRCibernetica/circuitpython-ideaboard/wiki/5.-CircuitPython-Getting-Started)
+[5. IdeaBoard Library Usage](https://github.com/CRCibernetica/circuitpython-ideaboard/wiki/5.-IdeaBoard-Library-Usage)
 
-[6. Adafruit IO](https://github.com/CRCibernetica/circuitpython-ideaboard/wiki/6.-Adafruit-IO)
+[6. CircuitPython Getting Started](https://github.com/CRCibernetica/circuitpython-ideaboard/wiki/6.-CircuitPython-Getting-Started)
 
-[7. Playing Music](https://github.com/CRCibernetica/circuitpython-ideaboard/wiki/7.-Playing-Music)
+[7. Adafruit IO](https://github.com/CRCibernetica/circuitpython-ideaboard/wiki/7.-Adafruit-IO)
 
-[8. ESPNOW Communication](https://github.com/CRCibernetica/circuitpython-ideaboard/wiki/8.-ESPNOW)
+[8. Playing Music](https://github.com/CRCibernetica/circuitpython-ideaboard/wiki/8.-Playing-Music)
+
+[9. ESPNOW Communication](https://github.com/CRCibernetica/circuitpython-ideaboard/wiki/9.-ESPNOW)
